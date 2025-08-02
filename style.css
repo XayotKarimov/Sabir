@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  padding: 5vh 2vw;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.game {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 5vh 4vw;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+h1 {
+  font-size: 6vw;
+  margin-bottom: 2vh;
+}
+
+p, h2 {
+  font-size: 4.5vw;
+  margin: 1vh 0;
+}
+
+button {
+  background-color: #ffcc00;
+  border: none;
+  padding: 15px 30px;
+  font-size: 5vw;
+  margin-top: 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.3s;
+  max-width: 100%;
+}
+
+button:hover {
+  background-color: #ffaa00;
+}
+
+/* Katta ekranlar (planshet va kompyuter) uchun fontni kamaytirish */
+@media (min-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+  p, h2 {
+    font-size: 1.2rem;
+  }
+  button {
+    font-size: 1.1rem;
+  }
+}
